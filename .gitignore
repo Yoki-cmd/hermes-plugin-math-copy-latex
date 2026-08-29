@@ -1,0 +1,11 @@
+# Hermes desktop plugin — repo layout
+#
+# This repository IS the plugin folder: clone it directly into
+# <HERMES_HOME>/desktop-plugins/ as `math-copy-latex` and it loads.
+*
+!.gitignore
+!README.md
+!LICENSE
+!desktop-plugins/
+!desktop-plugins/math-copy-latex/
+!desktop-plugins/math-copy-latex/plugin.js
